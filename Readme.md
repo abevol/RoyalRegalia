@@ -1,5 +1,7 @@
 # Royal Regalia
 
+**English** | [简体中文](Readme.zh-CN.md)
+
 Diegetic pixel-art enhancement suite for **Kingdom Two Crowns**, supporting both `IL2CPP` and `Mono` versions of the game in single-player, local co-op, and online co-op.
 
 - **Brand**: **Royal Regalia** / **君王御宝**
@@ -10,35 +12,9 @@ Diegetic pixel-art enhancement suite for **Kingdom Two Crowns**, supporting both
 
 ![Preview](preview.png)
 
-## Supported Languages
-
-1. [简体中文](Readme.zh-CN.md)
-2. [English](Readme.md)
-
-## Included Modules
-
-### Cartography
-
-Living ecological diorama overlay map featuring procedural biome sprites, day/night celestial astrolabe, swallowtail royal banner, bamboo stats slats, underfoot interactive callouts, and persistent fog-of-war saving.
-
-- `M`: Toggle overlay map
-- `Ctrl + F`: Toggle full map
-- `Ctrl + F5` / `Ctrl + F8`: Quick reload / quick save
-- `Ctrl + Arrow Keys`: Adjust horizontal offset and zoom scale
-
-### Steed Plume
-
-Directional crescent pixel stamina plume around your mount showing live stamina, well-fed golden sheen, and fatigue heartbeat pulse.
-
-- `N`: Toggle steed plume
-
-### Stewardship
-
-Optional gameplay balance module adjusting upgrade costs, build times, tower progression shortcuts, and coin bag capacity. Can be enabled or removed at any time via `RoyalRegaliaSetup.exe`.
-
 ## Installation & Verification
 
-1. Download **`RoyalRegaliaSetup.exe`** from the [latest Release](https://github.com/abevol/RoyalRegalia/releases).
+1. Direct download: [**RoyalRegaliaSetup.exe**](https://github.com/abevol/RoyalRegalia/releases/latest/download/RoyalRegaliaSetup.exe) (browse changelogs or standalone archives on the [Releases page](https://github.com/abevol/RoyalRegalia/releases)).
 2. Launch `RoyalRegaliaSetup.exe`:
    - Automatically locates your Steam installation of *Kingdom Two Crowns*.
    - Automatically detects `IL2CPP` vs `Mono` and deploys matching BepInEx 6 runtime files.
@@ -53,6 +29,27 @@ RoyalRegaliaSetup.exe --verify [--game-dir <path>]
 RoyalRegaliaSetup.exe --uninstall [--purge] [--remove-bepinex] [--game-dir <path>]
 RoyalRegaliaSetup.exe --status [--game-dir <path>]
 ```
+
+## Included Modules
+
+### Cartography
+
+Living ecological diorama overlay map featuring procedural biome sprites, day/night celestial astrolabe, swallowtail royal banner, bamboo stats slats, underfoot interactive callouts, an in-game Royal Decree settings scroll (top-right wax seal), and persistent fog-of-war saving.
+
+- `M`: Toggle overlay map
+- `Ctrl + F`: Toggle full map
+- `Ctrl + F5` / `Ctrl + F8`: Quick reload / quick save
+- `Ctrl + Arrow Keys`: Adjust horizontal offset and zoom scale
+
+### Steed Plume
+
+Directional crescent pixel stamina plume around your mount showing live stamina, well-fed golden sheen, and fatigue heartbeat pulse.
+
+- `N`: Toggle steed plume
+
+### Stewardship
+
+Optional gameplay balance module adjusting upgrade costs, build times, tower progression shortcuts, and coin bag capacity. Can be enabled or removed at any time via `RoyalRegaliaSetup.exe` or the in-game Royal Decree settings scroll.
 
 ## Configuration & Localization
 
