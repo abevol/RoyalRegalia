@@ -2,6 +2,8 @@
 
 **English** | [简体中文](Readme.zh-CN.md)
 
+[![Join Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/McKKWcfzGD)
+
 Diegetic pixel-art enhancement suite for **Kingdom Two Crowns**, supporting both `IL2CPP` and `Mono` versions of the game in single-player, local co-op, and online co-op.
 
 - **Brand**: **Royal Regalia** / **君王御宝**
