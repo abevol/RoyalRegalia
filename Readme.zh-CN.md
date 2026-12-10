@@ -2,6 +2,8 @@
 
 [English](Readme.md) | **简体中文**
 
+[![加入 Discord 社区](https://img.shields.io/badge/Discord-加入社区-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/McKKWcfzGD)
+
 **Royal Regalia（君王御宝）** 是专为 **《Kingdom Two Crowns（双冠王国）》** 打造的生态化像素器物增强套件，完整支持单人、本地双人分屏与线上联机，兼容 `IL2CPP` 与 `Mono` 双游戏版本。
 
 - **发布形态**：仅公开发布经混淆加固与密码学签名的编译产物，提供一站式可视化安装管理器与离线整合包。
