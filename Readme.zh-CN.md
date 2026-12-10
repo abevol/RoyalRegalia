@@ -1,0 +1,59 @@
+# Royal Regalia · 君王御宝
+
+**Royal Regalia（君王御宝）** 是专为 **《Kingdom Two Crowns（双冠王国）》** 打造的生态化像素器物增强套件，完整支持单人、本地双人分屏与线上联机，兼容 `IL2CPP` 与 `Mono` 双游戏版本。
+
+- **发布形态**：仅公开发布经混淆加固与密码学签名的编译产物，提供一站式可视化安装管理器与离线整合包。
+- **核心特性**：支持游戏内自动更新、功能模块无重启实时热更新、旧版配置与迷雾存档无损迁移及完整文件校验修复。
+
+## 界面预览
+
+![Preview](preview.png)
+
+## 语言选择
+
+1. [简体中文](Readme.zh-CN.md)
+2. [English](Readme.md)
+
+## 内置御宝模块
+
+### 舆图画卷
+
+将地图与情报彻底融入双冠世界观的顶部活体微缩生态画卷，包含六大 DLC 生态程序化像素地标、燕尾王旗、360° 天象星盘、双绳国力木简卷帘、撕边手札悬停浮窗以及脚下感应详情签牌。
+
+- `M`：显示或隐藏舆图画卷
+- `Ctrl + F`：切换全图视野
+- `Ctrl + F5` / `Ctrl + F8`：局内快捷读档 / 快捷存档
+- `Ctrl + 方向键`：微调地图水平偏移与缩放比例
+
+### 坐骑灵羽
+
+环绕坐骑的像素新月灵羽耐力弧，随骑乘朝向实时翻转，直观呈现当前耐力、饱食麦穗金辉与力竭双拍闪烁，并随昼夜火光与风场自动调色。
+
+- `N`：显示或隐藏坐骑灵羽
+
+### 皇家营造
+
+可选的平衡性增强模块，可调整部分防御塔升级价格、建造工时并扩充钱袋持币容量。安装器中默认不勾选，可随时按需启用或热卸载恢复原版数值。
+
+## 安装、校验与卸载
+
+1. 从 [最新发布页面](https://github.com/abevol/RoyalRegalia/releases) 下载 **`RoyalRegaliaSetup.exe`**。
+2. 双击运行即可进入可视化管理界面：
+   - **智能探测**：自动定位 Steam 版《Kingdom Two Crowns》目录，自动判别 `IL2CPP` 与 `Mono` 分支并部署匹配的 BepInEx 6 底座。
+   - **旧版无损迁移**：自动将历史 `KingdomMod.OverlayMap` 配置文件与探索进度存档迁移至 `BepInEx\config\RoyalRegalia\` 并清理冲突旧插件。
+   - **数字签名校验与修复**：使用 Ed25519 公钥与 SHA-256 校验全部核心文件与模块包，支持一键差分修复。
+   - **分级干净卸载**：可选择保留配置与探索存档仅移除模组，或彻底还原纯净游戏目录。
+
+### 命令行静默参数
+
+```text
+RoyalRegaliaSetup.exe --install [--repair] [--offline] [--game-dir <路径>] [--modules Cartography,SteedPlume,Stewardship] [--mirror <镜像URL>]
+RoyalRegaliaSetup.exe --verify [--game-dir <路径>]
+RoyalRegaliaSetup.exe --uninstall [--purge] [--remove-bepinex] [--game-dir <路径>]
+RoyalRegaliaSetup.exe --status [--game-dir <路径>]
+```
+
+## 自动更新与模块热更新
+
+- 游戏启动及运行期间会自动检查签名更新清单（支持自定义镜像源回退），功能模块（舆图画卷、坐骑灵羽、皇家营造）下载验签后会在游戏内无缝热更新并立即生效，无需重启游戏。
+- 按 `Ctrl + Shift + U` 可在游戏内随时手动触发一次更新检查。
