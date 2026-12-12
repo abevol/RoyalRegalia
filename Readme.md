@@ -58,5 +58,6 @@ Optional gameplay balance module adjusting upgrade costs, build times, tower pro
 Configuration files and custom overrides are stored under `Kingdom Two Crowns\BepInEx\config\RoyalRegalia\`:
 
 - `BepInEx\config\RoyalRegalia.cfg`: Module toggles and auto-update mirror settings.
-- `Cartography.cfg`, `MarkerStyle.cfg`, `GuiStyle.*.cfg`, `Language.*.cfg`: Map styling and localization templates.
+- `Cartography.cfg`, `MarkerStyle.cfg`, `GuiStyle.*.cfg`: Map styling and layout configuration.
 - `SteedPlume.cfg` & `Stewardship.cfg`: Per-module options.
+- **Built-in Localization**: English (`en-US`), Simplified Chinese (`zh-CN`), and Russian (`ru-RU`) are embedded inside the module without writing external language files. Switch languages via the in-game Royal Decree settings scroll or the `Language` option in `Cartography.cfg`.
