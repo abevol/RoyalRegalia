@@ -56,3 +56,12 @@ RoyalRegaliaSetup.exe --status [--game-dir <路径>]
 
 - 游戏启动及运行期间会自动检查签名更新清单（支持自定义镜像源回退），功能模块（舆图画卷、坐骑灵羽、皇家营造）下载验签后会在游戏内无缝热更新并立即生效，无需重启游戏。
 - 按 `Ctrl + Shift + U` 可在游戏内随时手动触发一次更新检查。
+
+## 配置与多语言
+
+配置文件与地图探索存档位于 `Kingdom Two Crowns\BepInEx\config\RoyalRegalia\`：
+
+- `BepInEx\config\RoyalRegalia.cfg`：模块开关与自动更新镜像源设置。
+- `Cartography.cfg`、`MarkerStyle.cfg`、`GuiStyle.*.cfg`：舆图行为、标记样式与界面字体布局配置。
+- `SteedPlume.cfg` 与 `Stewardship.cfg`：坐骑灵羽与皇家营造模块独立配置。
+- **内置三语支持**：简体中文（`zh-CN`）、英文（`en-US`）与俄文（`ru-RU`）语言资源已内嵌于模块内部，不再写出外部语言配置文件；可在游戏内「君王御令」设置面板或 `Cartography.cfg` 的 `Language` 项中随时切换。
