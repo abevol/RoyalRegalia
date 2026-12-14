@@ -2,7 +2,7 @@
 
 **English** | [简体中文](Readme.zh-CN.md)
 
-[![Join Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/McKKWcfzGD)
+[![Join Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/McKKWcfzGD) [![QQ Group 426165208](https://img.shields.io/badge/QQ%20Group-426165208-12B7F5?style=for-the-badge&logo=tencentqq&logoColor=white)](https://qm.qq.com/q/hs3bhC6kEg)
 
 Diegetic pixel-art enhancement suite for **Kingdom Two Crowns**, supporting both `IL2CPP` and `Mono` versions of the game in single-player, local co-op, and online co-op.
 
@@ -45,7 +45,7 @@ Living ecological diorama overlay map featuring procedural biome sprites, day/ni
 
 ### Steed Plume
 
-Directional crescent pixel stamina plume around your mount showing live stamina, well-fed golden sheen, and fatigue heartbeat pulse.
+Directional auspicious-cloud pixel stamina plume beneath your mount, sculpted with traditional ruyi cloud curls, flowing twin tails, live stamina frontier dithering, well-fed golden undercloud sheen, and fatigue heartbeat crimson veins.
 
 - `N`: Toggle steed plume
 
