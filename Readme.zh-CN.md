@@ -2,7 +2,7 @@
 
 [English](Readme.md) | **简体中文**
 
-[![加入 Discord 社区](https://img.shields.io/badge/Discord-加入社区-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/McKKWcfzGD)
+[![加入 Discord 社区](https://img.shields.io/badge/Discord-加入社区-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/McKKWcfzGD) [![加入 QQ 群 426165208](https://img.shields.io/badge/QQ群-426165208-12B7F5?style=for-the-badge&logo=tencentqq&logoColor=white)](https://qm.qq.com/q/hs3bhC6kEg)
 
 **Royal Regalia（君王御宝）** 是专为 **《Kingdom Two Crowns（双冠王国）》** 打造的生态化像素器物增强套件，完整支持单人、本地双人分屏与线上联机，兼容 `IL2CPP` 与 `Mono` 双游戏版本。
 
@@ -44,7 +44,7 @@ RoyalRegaliaSetup.exe --status [--game-dir <路径>]
 
 ### 坐骑灵羽
 
-环绕坐骑的像素新月灵羽耐力弧，随骑乘朝向实时翻转，直观呈现当前耐力、饱食麦穗金辉与力竭双拍闪烁，并随昼夜火光与风场自动调色。
+环绕坐骑的传统祥云造型像素踏云灵羽，具备如意卷云首、叠云身与随风翻卷的双歧流云尾，随骑乘朝向实时翻转，直观呈现当前耐力气锋、饱食金霞瑞云托带与力竭双拍赤纹脉动，并随六大生态与昼夜火光自动调色。
 
 - `N`：显示或隐藏坐骑灵羽
 
