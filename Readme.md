@@ -36,7 +36,7 @@ RoyalRegaliaSetup.exe --status [--game-dir <path>]
 
 ### Cartography
 
-Living ecological diorama overlay map featuring procedural biome sprites, day/night celestial astrolabe, swallowtail royal banner, bamboo stats slats, underfoot interactive callouts, an in-game Royal Decree settings scroll (top-right wax seal), and persistent fog-of-war saving.
+Living ecological diorama overlay map featuring procedural biome sprites, day/night celestial astrolabe, swallowtail royal banner, bamboo stats slats, underfoot interactive callouts, guard-tree ribbons and chop protection for camps, merchant houses, and active boar/hippo dens, world-space health bars and respawn timer rings, an in-game Royal Decree settings scroll (top-right wax seal), persistent fog-of-war saving, and optional vanilla new-island tutorial lock fix with vanilla log noise cleanup.
 
 - `M`: Toggle overlay map
 - `Ctrl + F`: Toggle full map
@@ -50,7 +50,7 @@ Directional auspicious-cloud pixel stamina plume beneath your mount, sculpted wi
 
 ### Stewardship
 
-Optional gameplay balance module adjusting upgrade costs, build times, tower progression shortcuts, and coin bag capacity. Can be enabled or removed at any time via `RoyalRegaliaSetup.exe` or the in-game Royal Decree settings scroll.
+Optional gameplay balance and convenience module covering tower upgrade costs, build times, progression shortcuts, coin bag capacity, hold-to-pay acceleration (supporting both repeated purchases and large coin payments, with an independent wharf-only toggle hidden while full hold-to-pay is enabled), and castle-level treasury daily interest cap scaling. Can be enabled or removed at any time via `RoyalRegaliaSetup.exe` or the in-game Royal Decree settings scroll.
 
 ## Configuration & Localization
 
