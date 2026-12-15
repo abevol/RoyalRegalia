@@ -40,7 +40,6 @@ RoyalRegaliaSetup.exe --status [--game-dir <路径>]
 - `M`：显示或隐藏舆图画卷
 - `Ctrl + F`：切换全图视野
 - `Ctrl + F5` / `Ctrl + F8`：局内快捷读档 / 快捷存档
-- `Ctrl + 方向键`：微调地图水平偏移与缩放比例
 
 ### 坐骑灵羽
 
