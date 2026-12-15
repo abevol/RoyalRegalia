@@ -41,7 +41,6 @@ Living ecological diorama overlay map featuring procedural biome sprites, day/ni
 - `M`: Toggle overlay map
 - `Ctrl + F`: Toggle full map
 - `Ctrl + F5` / `Ctrl + F8`: Quick reload / quick save
-- `Ctrl + Arrow Keys`: Adjust horizontal offset and zoom scale
 
 ### Steed Plume
 
