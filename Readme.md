@@ -50,7 +50,7 @@ Directional auspicious-cloud pixel stamina plume beneath your mount, sculpted wi
 
 ### Stewardship
 
-Optional gameplay balance and convenience module covering tower upgrade costs, build times, progression shortcuts, coin bag capacity, hold-to-pay acceleration (supporting both repeated purchases and large coin payments, with an independent wharf-only toggle hidden while full hold-to-pay is enabled), and castle-level treasury daily interest cap scaling. Can be enabled or removed at any time via `RoyalRegaliaSetup.exe` or the in-game Royal Decree settings scroll.
+Optional gameplay balance and convenience module covering tower upgrade costs, build times, progression shortcuts, coin bag capacity, hold-to-pay acceleration (supporting both repeated purchases and large coin payments, with an independent wharf-only toggle hidden while full hold-to-pay is enabled), hold-to-deposit treasury streaming (hold the pay button near the open banker or castle vault door to progressively stream coins straight into the treasury without ground drops or villager interception, while short taps still drop a single coin and a diegetic pixel crest tracks the session deposit count), and castle-level treasury daily interest cap scaling. Can be enabled or removed at any time via `RoyalRegaliaSetup.exe` or the in-game Royal Decree settings scroll.
 
 ## Configuration & Localization
 
