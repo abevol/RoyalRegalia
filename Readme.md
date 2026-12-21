@@ -36,7 +36,7 @@ RoyalRegaliaSetup.exe --status [--game-dir <path>]
 
 ### Cartography
 
-Living ecological diorama overlay map featuring procedural biome sprites, day/night celestial astrolabe, swallowtail royal banner, bamboo stats slats, underfoot interactive callouts, guard-tree ribbons and chop protection for camps, merchant houses, and active boar/hippo dens, world-space health bars and respawn timer rings, an in-game Royal Decree settings scroll (top-right wax seal), persistent fog-of-war saving, and optional vanilla fixes for the new-island tutorial lock, portal exit fade-out error, challenge island abandon errors (with an option to stay in the challenge/pause menu), and vanilla log noise cleanup.
+Living ecological diorama overlay map featuring procedural biome sprites, day/night celestial astrolabe, swallowtail royal banner, bamboo stats slats, underfoot interactive callouts, guard-tree ribbons and chop protection for camps, merchant houses, and active boar/hippo dens, world-space health bars and respawn timer rings, deer herding directional indicators, portal proximity and spawn warnings, an in-game Royal Decree settings scroll (top-right wax seal), persistent fog-of-war saving, and optional vanilla fixes for the new-island tutorial lock, portal exit fade-out error, challenge island abandon errors (with an option to stay in the challenge/pause menu), and vanilla log noise cleanup.
 
 - `M`: Toggle overlay map
 - `Ctrl + F`: Toggle full map
