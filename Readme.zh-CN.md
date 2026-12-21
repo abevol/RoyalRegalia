@@ -25,7 +25,7 @@
 ### 命令行静默参数
 
 ```text
-RoyalRegaliaSetup.exe --install [--repair] [--offline] [--game-dir <路径>] [--modules Cartography,SteedPlume,Stewardship] [--mirror <镜像URL>]
+RoyalRegaliaSetup.exe --install [--repair] [--offline] [--game-dir <路径>] [--modules Cartography,SteedPlume,Stewardship,RoyalDice] [--mirror <镜像URL>]
 RoyalRegaliaSetup.exe --verify [--game-dir <路径>]
 RoyalRegaliaSetup.exe --uninstall [--purge] [--remove-bepinex] [--game-dir <路径>]
 RoyalRegaliaSetup.exe --status [--game-dir <路径>]
@@ -51,9 +51,15 @@ RoyalRegaliaSetup.exe --status [--game-dir <路径>]
 
 可选的平衡性与便捷性增强模块，涵盖防御塔升级价格、建造工时与跳级优化、钱袋持币容量扩充、支付长按连投（同时支持少单多次连续购买与单次大额金币投币加速，并保留独立的「船坞长按连投」开关，开启前者时自动隐藏后者且对船坞同样生效）、金库长按直存（在营业中的银行家或城堡金库门旁长按支付键可将随身金币渐进加速直飞入金库，避免落地被臣民拾走，短按仍保留原版抛币，并附带世界空间鎏金像素直存印记与实时枚数统计）以及随城堡等级提升的金库每日利息上限。可在安装器或游戏内「君王御令」设置面板中随时按需启用或热卸载恢复原版数值。
 
+### 御苑骰戏
+
+位于城堡右侧城墙外侧的生态自适应酒馆法克尔骰摊，由游方骰客 NPC 驻守。完整还原《天国：拯救》法克尔计分规则，内置 6 种可收集王国异骰（支持行内 `[-]`/`[+]` 步进、左键循环增配/清零与右键逐枚卸下）、4 档真实金币赌注与喷泉返奖、血月之夜 200% 双倍彩池与必得异骰、个人战绩存档（胜负、净赢、连胜与单轮最高分）、防 `G` 键误触分屏弹窗拦截、原生低延迟酒馆音效、中英俄三语配音（中文支持云健、晓晓与东北方言三声线及对应台词一键切换），以及云端「御苑榜」五维排行榜（净赢榜、单轮王、连胜榜、胜场榜与满 10 局胜率榜，支持总榜/月榜切换，采用 Ed25519 与 HMAC 双签名实时认证、服务端发种确定性重放防改分及边缘缓存）。
+
+- 靠近骰摊按 `G` 或长按 `↓`：入座对弈
+
 ## 自动更新与模块热更新
 
-- 游戏启动及运行期间会自动检查签名更新清单（支持自定义镜像源回退），功能模块（舆图画卷、坐骑灵羽、皇家营造）下载验签后会在游戏内无缝热更新并立即生效，无需重启游戏。
+- 游戏启动及运行期间会自动检查签名更新清单（支持自定义镜像源回退），功能模块（舆图画卷、坐骑灵羽、皇家营造、御苑骰戏）下载验签后会在游戏内无缝热更新并立即生效，无需重启游戏。
 - 按 `Ctrl + Shift + U` 可在游戏内随时手动触发一次更新检查。
 
 ## 配置与多语言
@@ -62,5 +68,6 @@ RoyalRegaliaSetup.exe --status [--game-dir <路径>]
 
 - `BepInEx\config\RoyalRegalia.cfg`：模块开关与自动更新镜像源设置。
 - `Cartography.cfg`、`MarkerStyle.cfg`、`GuiStyle.*.cfg`：舆图行为、标记样式与界面字体布局配置。
-- `SteedPlume.cfg` 与 `Stewardship.cfg`：坐骑灵羽与皇家营造模块独立配置。
+- `SteedPlume.cfg`、`Stewardship.cfg` 与 `RoyalDice.cfg`：坐骑灵羽、皇家营造与御苑骰戏模块独立配置（含排行榜开关与可选自定义昵称）。
+- `RoyalDiceProfile.dat`：御苑骰戏异骰收藏、出战配置、个人战绩存档与本地排行榜 Ed25519 身份密钥（备份此文件即可跨设备延续排行榜身份）。
 - **内置三语支持**：简体中文（`zh-CN`）、英文（`en-US`）与俄文（`ru-RU`）语言资源已内嵌于模块内部，不再写出外部语言配置文件；可在游戏内「君王御令」设置面板或 `Cartography.cfg` 的 `Language` 项中随时切换。
