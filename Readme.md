@@ -8,7 +8,7 @@ Diegetic pixel-art enhancement suite for **Kingdom Two Crowns**, supporting both
 
 - **Brand**: **Royal Regalia** / **君王御宝**
 - **Distribution**: Closed-source signed binary packages only, distributed via `RoyalRegaliaSetup.exe` and standalone `.zip` archives.
-- **Hot Reload & Auto Update**: In-game hot-reloadable modules with Ed25519 signature verification and SHA-256 integrity checks.
+- **Hot Reload & Auto Update**: In-game hot-reloadable modules with Ed25519 signature verification and SHA-256 integrity checks, self-updating `Bootstrap`/Core, and silent auto-install for newly added default modules.
 
 ## Preview
 
@@ -19,7 +19,7 @@ Diegetic pixel-art enhancement suite for **Kingdom Two Crowns**, supporting both
 1. Direct download: [**RoyalRegaliaSetup.exe**](https://github.com/abevol/RoyalRegalia/releases/latest/download/RoyalRegaliaSetup.exe) (browse changelogs or standalone archives on the [Releases page](https://github.com/abevol/RoyalRegalia/releases)).
 2. Launch `RoyalRegaliaSetup.exe`:
    - Automatically locates your Steam installation of *Kingdom Two Crowns*.
-   - Automatically detects `IL2CPP` vs `Mono` and deploys matching BepInEx 6 runtime files.
+   - Automatically detects `IL2CPP` vs `Mono`, deploys matching BepInEx 6 runtime files, and syncs module selections with the installed directory while automatically selecting newly introduced default modules (fresh installs select Cartography, Steed Plume, and Royal Dice by default, leaving Stewardship optional).
    - Migrates existing `KingdomMod.OverlayMap` configurations and fog-of-war saves automatically.
    - Verifies Ed25519 signatures and SHA-256 hashes of all installed components, with one-click repair and clean uninstall.
 
@@ -58,11 +58,17 @@ Biome-adaptive tavern Farkle mini-game hosted by the Wandering Gambler just outs
 
 - `G` or hold `↓` near the stall: Open the dice table
 
+## Auto-Update & Hot Reload
+
+- On startup and in the background, the game checks the signed release manifest (with optional mirror fallback). Installed feature modules (Cartography, Steed Plume, Stewardship, Royal Dice) are downloaded, verified, and hot-reloaded seamlessly in-game without restarting.
+- When future releases introduce new required or default-selected feature modules, they are silently downloaded, verified, and hot-loaded by default (respecting `AutoInstallNewModules`, explicit disables in `RoyalRegalia.cfg`, and optional modules deselected via `RoyalRegaliaSetup.exe`, without force-installing non-default optional balance modules). Updates to `Bootstrap` and `Core` are verified in the background, applied on the next game launch, and synced to `manifest.local.json` and `install-state.json`.
+- Press `Ctrl + Shift + U` in-game at any time to trigger a manual update check.
+
 ## Configuration & Localization
 
 Configuration files and custom overrides are stored under `Kingdom Two Crowns\BepInEx\config\RoyalRegalia\`:
 
-- `BepInEx\config\RoyalRegalia.cfg`: Module toggles and auto-update mirror settings.
+- `BepInEx\config\RoyalRegalia.cfg`: Module toggles, automatic silent installation of new default modules (`AutoInstallNewModules`), and auto-update mirror settings.
 - `Cartography.cfg`, `MarkerStyle.cfg`, `GuiStyle.*.cfg`: Map styling and layout configuration.
 - `SteedPlume.cfg`, `Stewardship.cfg` & `RoyalDice.cfg`: Per-module options (including leaderboard toggle and optional custom display name in `RoyalDice.cfg`).
 - `RoyalDiceProfile.dat`: Persistent relic dice collection, loadout, match records, and local leaderboard Ed25519 identity key (back up this file to keep your leaderboard identity across devices).
