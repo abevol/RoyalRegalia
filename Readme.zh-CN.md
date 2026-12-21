@@ -17,7 +17,7 @@
 
 1. 点击直链下载：[**RoyalRegaliaSetup.exe**](https://github.com/abevol/RoyalRegalia/releases/latest/download/RoyalRegaliaSetup.exe)（如需查看更新日志或离线整合包，可前往 [最新发布页面](https://github.com/abevol/RoyalRegalia/releases)）。
 2. 双击运行即可进入可视化管理界面：
-   - **智能探测**：自动定位 Steam 版《Kingdom Two Crowns》目录，自动判别 `IL2CPP` 与 `Mono` 分支并部署匹配的 BepInEx 6 底座。
+   - **智能探测与模块同步**：自动定位 Steam 版《Kingdom Two Crowns》目录，判别 `IL2CPP` 与 `Mono` 分支并部署匹配的 BepInEx 6 底座；已安装目录自动同步现有模块勾选并补勾新版新增默认模块（全新安装默认勾选舆图画卷、坐骑灵羽与御苑骰戏，皇家营造保持可选）。
    - **旧版无损迁移**：自动将历史 `KingdomMod.OverlayMap` 配置文件与探索进度存档迁移至 `BepInEx\config\RoyalRegalia\` 并清理冲突旧插件。
    - **数字签名校验与修复**：使用 Ed25519 公钥与 SHA-256 校验全部核心文件与模块包，支持一键差分修复。
    - **分级干净卸载**：可选择保留配置与探索存档仅移除模组，或彻底还原纯净游戏目录。
@@ -59,14 +59,15 @@ RoyalRegaliaSetup.exe --status [--game-dir <路径>]
 
 ## 自动更新与模块热更新
 
-- 游戏启动及运行期间会自动检查签名更新清单（支持自定义镜像源回退），功能模块（舆图画卷、坐骑灵羽、皇家营造、御苑骰戏）下载验签后会在游戏内无缝热更新并立即生效，无需重启游戏。
+- 游戏启动及运行期间会自动检查签名更新清单（支持自定义镜像源回退），已安装功能模块（舆图画卷、坐骑灵羽、皇家营造、御苑骰戏）下载验签后会在游戏内无缝热更新并立即生效，无需重启游戏。
+- 当未来版本引入新的必选或默认功能模块时，默认会自动静默下载验签并热加载生效（同时尊重 `AutoInstallNewModules` 配置、显式禁用项及通过安装器主动取消勾选的可选模块，不强推非默认可选平衡模块）；核心底座与 `Bootstrap` 引导程序更新会在后台校验就绪后于下次重启游戏生效，并自动同步本地校验清单 `manifest.local.json` 与 `install-state.json`。
 - 按 `Ctrl + Shift + U` 可在游戏内随时手动触发一次更新检查。
 
 ## 配置与多语言
 
 配置文件与地图探索存档位于 `Kingdom Two Crowns\BepInEx\config\RoyalRegalia\`：
 
-- `BepInEx\config\RoyalRegalia.cfg`：模块开关与自动更新镜像源设置。
+- `BepInEx\config\RoyalRegalia.cfg`：模块开关、新增模块自动静默安装（`AutoInstallNewModules`）与自动更新镜像源设置。
 - `Cartography.cfg`、`MarkerStyle.cfg`、`GuiStyle.*.cfg`：舆图行为、标记样式与界面字体布局配置。
 - `SteedPlume.cfg`、`Stewardship.cfg` 与 `RoyalDice.cfg`：坐骑灵羽、皇家营造与御苑骰戏模块独立配置（含排行榜开关与可选自定义昵称）。
 - `RoyalDiceProfile.dat`：御苑骰戏异骰收藏、出战配置、个人战绩存档与本地排行榜 Ed25519 身份密钥（备份此文件即可跨设备延续排行榜身份）。
