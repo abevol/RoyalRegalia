@@ -26,7 +26,7 @@ Diegetic pixel-art enhancement suite for **Kingdom Two Crowns**, supporting both
 ### CLI Automation Options
 
 ```text
-RoyalRegaliaSetup.exe --install [--repair] [--offline] [--game-dir <path>] [--modules Cartography,SteedPlume,Stewardship] [--mirror <url>]
+RoyalRegaliaSetup.exe --install [--repair] [--offline] [--game-dir <path>] [--modules Cartography,SteedPlume,Stewardship,RoyalDice] [--mirror <url>]
 RoyalRegaliaSetup.exe --verify [--game-dir <path>]
 RoyalRegaliaSetup.exe --uninstall [--purge] [--remove-bepinex] [--game-dir <path>]
 RoyalRegaliaSetup.exe --status [--game-dir <path>]
@@ -52,11 +52,18 @@ Directional auspicious-cloud pixel stamina plume beneath your mount, sculpted wi
 
 Optional gameplay balance and convenience module covering tower upgrade costs, build times, progression shortcuts, coin bag capacity, hold-to-pay acceleration (supporting both repeated purchases and large coin payments, with an independent wharf-only toggle hidden while full hold-to-pay is enabled), hold-to-deposit treasury streaming (hold the pay button near the open banker or castle vault door to progressively stream coins straight into the treasury without ground drops or villager interception, while short taps still drop a single coin and a diegetic pixel crest tracks the session deposit count), and castle-level treasury daily interest cap scaling. Can be enabled or removed at any time via `RoyalRegaliaSetup.exe` or the in-game Royal Decree settings scroll.
 
+### Royal Dice
+
+Biome-adaptive tavern Farkle mini-game hosted by the Wandering Gambler just outside the right inner castle wall. Features full *Kingdom Come: Deliverance* Farkle scoring rules, 6 collectible Kingdom relic dice with inline `[-]`/`[+]` loadout steppers and click-to-cycle controls, 4 wager tiers with real gold coin fountains, Blood Moon 200% double stakes with guaranteed relic drops, persistent match records (wins, losses, net coins, streak, and best turn score), built-in guard against `G`-key split-screen prompt conflicts, synthesized low-latency tavern sound effects, trilingual voice lines (`en-US`, `ru-RU`, and three switchable `zh-CN` voices including standard male, standard female, and Northeast dialect), and an online five-board leaderboard (Net Gold, Best Turn, Best Streak, Wins, and 10+ match Win Rate across All-Time and Monthly seasons, backed by Ed25519 + HMAC dual-signed real-time match certification, server-seeded deterministic match replay, anti-cheat checks, and edge caching).
+
+- `G` or hold `↓` near the stall: Open the dice table
+
 ## Configuration & Localization
 
 Configuration files and custom overrides are stored under `Kingdom Two Crowns\BepInEx\config\RoyalRegalia\`:
 
 - `BepInEx\config\RoyalRegalia.cfg`: Module toggles and auto-update mirror settings.
 - `Cartography.cfg`, `MarkerStyle.cfg`, `GuiStyle.*.cfg`: Map styling and layout configuration.
-- `SteedPlume.cfg` & `Stewardship.cfg`: Per-module options.
+- `SteedPlume.cfg`, `Stewardship.cfg` & `RoyalDice.cfg`: Per-module options (including leaderboard toggle and optional custom display name in `RoyalDice.cfg`).
+- `RoyalDiceProfile.dat`: Persistent relic dice collection, loadout, match records, and local leaderboard Ed25519 identity key (back up this file to keep your leaderboard identity across devices).
 - **Built-in Localization**: English (`en-US`), Simplified Chinese (`zh-CN`), and Russian (`ru-RU`) are embedded inside the module without writing external language files. Switch languages via the in-game Royal Decree settings scroll or the `Language` option in `Cartography.cfg`.
