@@ -16,10 +16,16 @@ Diegetic pixel-art enhancement suite for **Kingdom Two Crowns**, supporting both
 
 ## Installation & Verification
 
-1. Direct download: [**RoyalRegaliaSetup.exe**](https://github.com/abevol/RoyalRegalia/releases/latest/download/RoyalRegaliaSetup.exe) (browse changelogs or standalone archives on the [Releases page](https://github.com/abevol/RoyalRegalia/releases)).
-2. Launch `RoyalRegaliaSetup.exe`:
+1. Download the installer for your platform (browse changelogs or standalone archives on the [Releases page](https://github.com/abevol/RoyalRegalia/releases)):
+   - **Windows**: [**RoyalRegaliaSetup.exe**](https://github.com/abevol/RoyalRegalia/releases/latest/download/RoyalRegaliaSetup.exe) (double-click to open the visual manager)
+   - **Linux x64**: [**RoyalRegaliaSetup-linux-x64**](https://github.com/abevol/RoyalRegalia/releases/latest/download/RoyalRegaliaSetup-linux-x64) (interactive terminal wizard + full CLI for desktop Linux, Steam Deck, and WSL):
+     ```bash
+     curl -fsSL https://github.com/abevol/RoyalRegalia/releases/latest/download/RoyalRegaliaSetup-linux-x64 -o RoyalRegaliaSetup-linux-x64 && chmod +x RoyalRegaliaSetup-linux-x64 && ./RoyalRegaliaSetup-linux-x64
+     ```
+     For native Linux builds, set Steam launch options to `./run_bepinex.sh %command%`.
+2. Key capabilities:
    - Automatically locates your Steam installation of *Kingdom Two Crowns*.
-   - Automatically detects `IL2CPP` vs `Mono`, deploys matching BepInEx 6 runtime files, and syncs module selections with the installed directory while automatically selecting newly introduced default modules (fresh installs select Cartography, Steed Plume, and Royal Dice by default, leaving Stewardship optional).
+   - Automatically detects `IL2CPP` vs `Mono`, deploys matching BepInEx 6 runtime files, and syncs module selections with the installed directory while automatically selecting newly introduced default modules (fresh installs select all feature modules by default; all except Cartography can be deselected as needed).
    - Migrates existing `KingdomMod.OverlayMap` configurations and fog-of-war saves automatically.
    - Verifies Ed25519 signatures and SHA-256 hashes of all installed components, with one-click repair and clean uninstall.
 
