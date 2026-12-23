@@ -15,9 +15,15 @@
 
 ## 安装、校验与卸载
 
-1. 点击直链下载：[**RoyalRegaliaSetup.exe**](https://github.com/abevol/RoyalRegalia/releases/latest/download/RoyalRegaliaSetup.exe)（如需查看更新日志或离线整合包，可前往 [最新发布页面](https://github.com/abevol/RoyalRegalia/releases)）。
-2. 双击运行即可进入可视化管理界面：
-   - **智能探测与模块同步**：自动定位 Steam 版《Kingdom Two Crowns》目录，判别 `IL2CPP` 与 `Mono` 分支并部署匹配的 BepInEx 6 底座；已安装目录自动同步现有模块勾选并补勾新版新增默认模块（全新安装默认勾选舆图画卷、坐骑灵羽与御苑骰戏，皇家营造保持可选）。
+1. 点击直链下载对应平台安装器（如需查看更新日志或离线整合包，可前往 [最新发布页面](https://github.com/abevol/RoyalRegalia/releases)）：
+   - **Windows**：[**RoyalRegaliaSetup.exe**](https://github.com/abevol/RoyalRegalia/releases/latest/download/RoyalRegaliaSetup.exe)（双击启动可视化管理界面）
+   - **Linux x64**：[**RoyalRegaliaSetup-linux-x64**](https://github.com/abevol/RoyalRegalia/releases/latest/download/RoyalRegaliaSetup-linux-x64)（终端交互向导 + CLI 双模，支持桌面、Steam Deck 与 WSL）：
+     ```bash
+     curl -fsSL https://github.com/abevol/RoyalRegalia/releases/latest/download/RoyalRegaliaSetup-linux-x64 -o RoyalRegaliaSetup-linux-x64 && chmod +x RoyalRegaliaSetup-linux-x64 && ./RoyalRegaliaSetup-linux-x64
+     ```
+     原生 Linux 版安装完成后，请在 Steam 游戏启动选项中填入 `./run_bepinex.sh %command%`。
+2. 功能特性：
+   - **智能探测与模块同步**：自动定位 Steam 版《Kingdom Two Crowns》目录，判别 `IL2CPP` 与 `Mono` 分支并部署匹配的 BepInEx 6 底座；已安装目录自动同步现有模块勾选并补勾新版新增默认模块（全新安装默认勾选全部功能模块，除舆图画卷外均可按需取消勾选）。
    - **旧版无损迁移**：自动将历史 `KingdomMod.OverlayMap` 配置文件与探索进度存档迁移至 `BepInEx\config\RoyalRegalia\` 并清理冲突旧插件。
    - **数字签名校验与修复**：使用 Ed25519 公钥与 SHA-256 校验全部核心文件与模块包，支持一键差分修复。
    - **分级干净卸载**：可选择保留配置与探索存档仅移除模组，或彻底还原纯净游戏目录。
@@ -53,7 +59,7 @@ RoyalRegaliaSetup.exe --status [--game-dir <路径>]
 
 ### 御苑骰戏
 
-位于城堡右侧城墙外侧的生态自适应酒馆法克尔骰摊，由游方骰客 NPC 驻守。完整还原《天国：拯救》法克尔计分规则，内置 6 种可收集王国异骰（支持行内 `[-]`/`[+]` 步进、左键循环增配/清零与右键逐枚卸下）、4 档真实金币赌注与喷泉返奖、血月之夜 200% 双倍彩池与必得异骰、个人战绩存档（胜负、净赢、连胜与单轮最高分）、全键盘与手柄（Xbox / PlayStation / Switch）无鼠标操作与呼吸焦点框、鲜明的君王/骰客回合阵营视觉区分（对称像素御冠与骰客头像、御金/绯红计分卡与锁定架、敌方绯红选骰描边、八角内沿轻氛围边晕、骰客回合观战底栏与零停顿换边飘带）、防 `G` 键误触分屏弹窗拦截、原生低延迟酒馆音效、中英俄三语配音（中文支持云健、晓晓与东北方言三声线及对应台词一键切换），以及云端「御苑榜」五维排行榜（净赢榜、单轮王、连胜榜、胜场榜与满 10 局胜率榜，支持总榜/月榜切换，采用 Ed25519 与 HMAC 双签名实时认证、服务端发种确定性重放防改分及边缘缓存）。
+位于城堡右侧城墙外侧的生态自适应酒馆法克尔骰摊，由游方骰客 NPC 驻守。完整还原《天国：拯救》法克尔计分规则，内置 6 种可收集王国异骰（支持行内 `[-]`/`[+]` 步进、左键循环增配/清零与右键逐枚卸下）、4 档真实金币赌注与喷泉返奖、血月之夜 200% 双倍彩池与必得异骰、个人战绩存档（胜负、净赢、连胜与单轮最高分）、全键盘与手柄（Xbox / PlayStation / Switch）无鼠标操作与呼吸焦点框、鲜明的君王/骰客回合阵营视觉区分（对称像素御冠与骰客头像、御金/绯红计分卡与锁定架、敌方绯红选骰描边、八角内沿轻氛围边晕、骰客回合观战底栏与零停顿换边飘带）、防 `G` 键误触分屏弹窗拦截、原生低延迟酒馆音效、中英俄三语配音（中文支持云健、晓晓与东北方言三声线及对应台词一键切换），以及云端「御苑榜」五维排行榜（盈金榜、单轮王、连胜榜、胜场榜与满 10 局胜率榜，支持总榜/月榜切换，采用 Ed25519 与 HMAC 双签名实时认证、服务端发种确定性重放防改分及边缘缓存）。
 
 - 靠近骰摊按 `G` 或长按 `↓`：入座对弈
 - 界面内操作：方向键 / `WASD`（或手柄十字键 / 左摇杆）导航，`Enter` 确认，`V` 切中文配音，`L` 榜单，`H` 规则，`Esc` 逐层返回或离桌；大厅 `1`–`4` 选档、`[-]`/`[+]` 步进配装、`F` 纯白木局、`Space` 开局；对局 `1`–`6` 选骰、`A` 智能选牌、`R` 锁定重投或热骰续投、`Space` 收分落袋、`Backspace` 清空选骰
