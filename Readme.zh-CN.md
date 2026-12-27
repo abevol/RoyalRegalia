@@ -31,7 +31,7 @@
 ### 命令行静默参数
 
 ```text
-RoyalRegaliaSetup.exe --install [--repair] [--offline] [--game-dir <路径>] [--modules Cartography,SteedPlume,Stewardship,RoyalDice] [--mirror <镜像URL>]
+RoyalRegaliaSetup.exe --install [--repair] [--offline] [--game-dir <路径>] [--modules Cartography,SteedPlume,Stewardship,RoyalDice,Fellowship] [--mirror <镜像URL>]
 RoyalRegaliaSetup.exe --verify [--game-dir <路径>]
 RoyalRegaliaSetup.exe --uninstall [--purge] [--remove-bepinex] [--game-dir <路径>]
 RoyalRegaliaSetup.exe --status [--game-dir <路径>]
@@ -64,9 +64,15 @@ RoyalRegaliaSetup.exe --status [--game-dir <路径>]
 - 靠近骰摊按 `G` 或长按 `↓`：入座对弈
 - 界面内操作：方向键 / `WASD`（或手柄十字键 / 左摇杆）导航，`Enter` 确认，`V` 切中文配音，`L` 榜单，`H` 规则，`Esc` 逐层返回或离桌；大厅 `1`–`4` 选档、`[-]`/`[+]` 步进配装、`F` 纯白木局、`Space` 开局；对局 `1`–`6` 选骰、`A` 智能选牌、`R` 锁定重投或热骰续投、`Space` 收分落袋、`Backspace` 清空选骰
 
+### 王庭同袍
+
+突破好友限制的联机大厅模块，支持与使用本模组的玩家共同游玩。可在卷轴大厅内创建或浏览公开与加密房间、通过 6 位房码定向查找房间，并配有左下角粗像素悬木牌状态挂件实时显示房间数与联机状态（随六大生态、昼夜光影与冬季积雪联动，可在大厅界面内一键开关）。
+
+- `F8`：打开或关闭王庭同袍联机大厅
+
 ## 自动更新与模块热更新
 
-- 游戏启动及运行期间会自动检查签名更新清单（支持自定义镜像源回退），已安装功能模块（舆图画卷、坐骑灵羽、皇家营造、御苑骰戏）下载验签后会在游戏内无缝热更新并立即生效，无需重启游戏。
+- 游戏启动及运行期间会自动检查签名更新清单（支持自定义镜像源回退），已安装功能模块（舆图画卷、坐骑灵羽、皇家营造、御苑骰戏、王庭同袍）下载验签后会在游戏内无缝热更新并立即生效，无需重启游戏。
 - 当未来版本引入新的必选或默认功能模块时，默认会自动静默下载验签并热加载生效（同时尊重 `AutoInstallNewModules` 配置、显式禁用项及通过安装器主动取消勾选的可选模块，不强推非默认可选平衡模块）；核心底座与 `Bootstrap` 引导程序更新会在后台校验就绪后于下次重启游戏生效，并自动同步本地校验清单 `manifest.local.json` 与 `install-state.json`。
 - 按 `Ctrl + Shift + U` 可在游戏内随时手动触发一次更新检查。
 
@@ -76,6 +82,6 @@ RoyalRegaliaSetup.exe --status [--game-dir <路径>]
 
 - `BepInEx\config\RoyalRegalia.cfg`：模块开关、新增模块自动静默安装（`AutoInstallNewModules`）与自动更新镜像源设置。
 - `Cartography.cfg`、`MarkerStyle.cfg`、`GuiStyle.*.cfg`：舆图行为、标记样式与界面字体布局配置。
-- `SteedPlume.cfg`、`Stewardship.cfg` 与 `RoyalDice.cfg`：坐骑灵羽、皇家营造与御苑骰戏模块独立配置（含排行榜开关与可选自定义昵称）。
+- `SteedPlume.cfg`、`Stewardship.cfg`、`RoyalDice.cfg` 与 `Fellowship.cfg`：坐骑灵羽、皇家营造、御苑骰戏与王庭同袍模块独立配置（含排行榜开关与可选自定义昵称，以及联机大厅热键与悬木牌挂件开关）。
 - `RoyalDiceProfile.dat`：御苑骰戏异骰收藏、出战配置、个人战绩存档与本地排行榜 Ed25519 身份密钥（备份此文件即可跨设备延续排行榜身份）。
 - **内置三语支持**：简体中文（`zh-CN`）、英文（`en-US`）与俄文（`ru-RU`）语言资源已内嵌于模块内部，不再写出外部语言配置文件；可在游戏内「君王御令」设置面板或 `Cartography.cfg` 的 `Language` 项中随时切换。
