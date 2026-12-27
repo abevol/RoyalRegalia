@@ -32,7 +32,7 @@ Diegetic pixel-art enhancement suite for **Kingdom Two Crowns**, supporting both
 ### CLI Automation Options
 
 ```text
-RoyalRegaliaSetup.exe --install [--repair] [--offline] [--game-dir <path>] [--modules Cartography,SteedPlume,Stewardship,RoyalDice] [--mirror <url>]
+RoyalRegaliaSetup.exe --install [--repair] [--offline] [--game-dir <path>] [--modules Cartography,SteedPlume,Stewardship,RoyalDice,Fellowship] [--mirror <url>]
 RoyalRegaliaSetup.exe --verify [--game-dir <path>]
 RoyalRegaliaSetup.exe --uninstall [--purge] [--remove-bepinex] [--game-dir <path>]
 RoyalRegaliaSetup.exe --status [--game-dir <path>]
@@ -65,9 +65,15 @@ Biome-adaptive tavern Farkle mini-game hosted by the Wandering Gambler just outs
 - `G` or hold `↓` near the stall: Open the dice table
 - Table controls: Arrow keys / `WASD` (or D-pad / Left Stick) to navigate, `Enter` to confirm, `V` voice, `L` leaderboard, `H` rules, `Esc` back/leave; Lobby `1`–`4` tiers, `[-]`/`[+]` loadout step, `F` Fair Wood, `Space` start; Match `1`–`6` dice, `A` auto-select, `R` roll/hot dice, `Space` bank, `Backspace` clear selection
 
+### Fellowship
+
+Multiplayer lobby suite for playing with fellow mod users beyond your friends list. Host or browse public and password-protected rooms, search directly by 6-character room code, and track live room counts and online status from a bottom-left hanging pixel wooden signboard that adapts to biomes, day/night lighting, and winter snow (with a toggle built into the lobby panel).
+
+- `F8`: Open or close the Fellowship lobby browser
+
 ## Auto-Update & Hot Reload
 
-- On startup and in the background, the game checks the signed release manifest (with optional mirror fallback). Installed feature modules (Cartography, Steed Plume, Stewardship, Royal Dice) are downloaded, verified, and hot-reloaded seamlessly in-game without restarting.
+- On startup and in the background, the game checks the signed release manifest (with optional mirror fallback). Installed feature modules (Cartography, Steed Plume, Stewardship, Royal Dice, Fellowship) are downloaded, verified, and hot-reloaded seamlessly in-game without restarting.
 - When future releases introduce new required or default-selected feature modules, they are silently downloaded, verified, and hot-loaded by default (respecting `AutoInstallNewModules`, explicit disables in `RoyalRegalia.cfg`, and optional modules deselected via `RoyalRegaliaSetup.exe`, without force-installing non-default optional balance modules). Updates to `Bootstrap` and `Core` are verified in the background, applied on the next game launch, and synced to `manifest.local.json` and `install-state.json`.
 - Press `Ctrl + Shift + U` in-game at any time to trigger a manual update check.
 
@@ -77,6 +83,6 @@ Configuration files and custom overrides are stored under `Kingdom Two Crowns\Be
 
 - `BepInEx\config\RoyalRegalia.cfg`: Module toggles, automatic silent installation of new default modules (`AutoInstallNewModules`), and auto-update mirror settings.
 - `Cartography.cfg`, `MarkerStyle.cfg`, `GuiStyle.*.cfg`: Map styling and layout configuration.
-- `SteedPlume.cfg`, `Stewardship.cfg` & `RoyalDice.cfg`: Per-module options (including leaderboard toggle and optional custom display name in `RoyalDice.cfg`).
+- `SteedPlume.cfg`, `Stewardship.cfg`, `RoyalDice.cfg` & `Fellowship.cfg`: Per-module options (including leaderboard toggle and optional custom display name in `RoyalDice.cfg`, plus lobby hotkey and wooden status widget toggle in `Fellowship.cfg`).
 - `RoyalDiceProfile.dat`: Persistent relic dice collection, loadout, match records, and local leaderboard Ed25519 identity key (back up this file to keep your leaderboard identity across devices).
 - **Built-in Localization**: English (`en-US`), Simplified Chinese (`zh-CN`), and Russian (`ru-RU`) are embedded inside the module without writing external language files. Switch languages via the in-game Royal Decree settings scroll or the `Language` option in `Cartography.cfg`.
